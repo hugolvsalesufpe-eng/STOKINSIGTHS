@@ -1,0 +1,158 @@
+﻿ITEM;REFERENCIA;DESCRIÇÃO;VALOR UND;ESTOQUE ATUAL;VALOR TOTAL
+1;135;Cimento CP II 50kg;8.51;11.0;93.61
+2;119;Areia fina;22.5;1.0;22.5
+3;122;Areia média;15.51;2.0;31.02
+4;251;Areia grossa;15.6;4.0;62.4
+5;129;Brita 0;16.5;3.0;49.5
+6;127;Brita 1;55.0;1.0;55.0
+7;118;Brita 2;25.5;5.0;127.5
+8;124;Brita 3;10.5;8.0;84.0
+9;123;Pedrisco;10.51;1.0;10.51
+10;218;Cal hidratada;7.51;2.0;15.02
+11;1;Gesso em pó;7.5;2.0;15.0
+12;195;Argamassa AC-I;7.9;4.0;31.6
+13;291;Argamassa AC-II;35.2;2.0;70.4
+14;130;Argamassa AC-III;4.99;1.0;4.99
+15;126;Rejunte cinza;16.24;8.0;129.92
+16;66;Rejunte branco;11.0;9.0;99.0
+17;67;Bloco cerâmico 8 furos;10.0;1.0;10.0
+18;175;Bloco cerâmico 9 furos;8.47;3.0;25.41
+19;209;Tijolo maciço;8.47;5.0;42.35
+20;79;Bloco de concreto;30.0;4.0;120.0
+21;74;Tijolo ecológico;18.0;4.0;72.0
+22;76;Cano PVC 25mm;25.0;5.0;125.0
+23;75;Cano PVC 50mm;33.0;4.0;132.0
+24;3;Cano PVC 75mm;5.0;22.0;110.0
+25;258;Cano PVC 100mm;14.5;2.0;29.0
+26;269;Joelho PVC 90° 25mm;60.0;1.0;60.0
+27;158;Joelho PVC 90° 50mm;5.0;229.0;1145.0
+28;262;Joelho PVC 90° 75mm;3.41;15.0;51.15
+29;263;Joelho PVC 90° 100mm;4.65;5.0;23.25
+30;159;Joelho PVC 45° 50mm;10.0;1.0;10.0
+31;161;Curva de PVC 90° 50mm;10.0;1.0;10.0
+32;70;Tê PVC 50mm;4.22;4.0;16.88
+33;296;Luva PVC 50mm;1.35;71.0;95.85
+34;78;"Registro de esfera 1/2""";21.0;1.0;21.0
+35;280;"Registro de esfera 3/4""";5.84;26.0;151.84
+36;305;"Registro de pressão 1""";19.0;4.0;76.0
+37;304;Caixa d’água 500L;21.0;4.0;84.0
+38;307;Caixa d’água 1000L;19.0;2.0;38.0
+39;306;"Torneira metálica 1/2""";19.0;3.0;57.0
+40;308;"Torneira plástica 1/2""";20.0;4.0;80.0
+41;55;Torneira de jardim;6.0;11.0;66.0
+42;57;Válvula de descarga;6.0;3.0;18.0
+43;56;Assento sanitário;6.0;4.0;24.0
+44;13;Bacia sanitária com caixa acoplada;6.25;24.0;150.0
+45;58;Lavatório;6.0;12.0;72.0
+46;59;Pia de cozinha inox;10.0;3.0;30.0
+47;172;Tanque de lavar roupa;4.2;44.0;184.8
+48;276;"Tubo galvanizado 1/2""";3.13;5.0;15.65
+49;287;Fita veda rosca;0.13;7.0;0.91
+50;288;Vedante silicone;1.64;8.0;13.12
+51;245;Fio elétrico 1,5mm;2.69;2.0;5.38
+52;292;Fio elétrico 2,5mm;7.5;4.0;30.0
+53;28;Fio elétrico 4mm;3.23;12.0;38.76
+54;71;Fio elétrico 6mm;9.25;30.5;282.13
+55;69;Eletroduto PVC 20mm;7.99;22.0;175.78
+56;249;Eletroduto PVC 25mm;2.0;11.0;22.0
+57;244;Caixa de passagem 4x2;3.5;6.0;21.0
+58;47;Caixa de passagem 4x4;12.99;2.0;25.98
+59;43;Interruptor simples;11.5;1.0;11.5
+60;41;Interruptor duplo;7.99;3.0;23.97
+61;33;Tomada simples;13.0;1.0;13.0
+62;273;Tomada dupla;4.0;1.0;4.0
+63;186;Disjuntor 10A;6.99;1.0;6.99
+64;27;Disjuntor 20A;7.99;1.0;7.99
+65;275;Disjuntor 30A;1.55;2.0;3.1
+66;29;Disjuntor 40A;15.69;1.0;15.69
+67;44;Disjuntor 50A;4.39;8.0;35.12
+68;45;Quadro de distribuição;8.79;3.0;26.37
+69;228;Cabo de cobre 10mm;1.59;2.0;3.18
+70;188;Lâmpada LED 9W;19.99;1.0;19.99
+71;35;Lâmpada LED 15W;6.25;2.0;12.5
+72;34;Refletor LED 50W;2.85;3.0;8.55
+73;201;Soquete E27;26.9;1.0;26.9
+74;230;Fita isolante;15.9;1.0;15.9
+75;293;Parafuso com bucha 6mm;0.99;1.0;0.99
+76;242;Parafuso com bucha 8mm;2.99;2.0;5.98
+77;274;Prego 17x27;6.5;2.0;13.0
+78;187;Prego 18x27;2.3;5.0;11.5
+79;38;Pregos galvanizados 20x30;3.8;1.0;3.8
+80;185;Arame recozido;2.0;4.0;8.0
+81;278;Tela soldada;5.99;4.0;23.96
+82;277;Vergalhão 8mm;0.78;20.0;15.6
+83;212;Vergalhão 10mm;5.0;3.0;15.0
+84;31;Vergalhão 12,5mm;4.5;3.0;13.5
+85;10;Tela de alambrado;1.0;1.0;1.0
+86;193;Porta de madeira;1.14;44.0;50.16
+87;6;Janela de alumínio;1.0;14.0;14.0
+88;282;Viga de madeira 5x10;1.0;8.0;8.0
+89;285;Tábuas de pinus;0.4;24.0;9.6
+90;284;Madeira sarrafo;2.0;295.0;590.0
+91;180;MDF 15mm;17.0;7.36;125.14
+92;93;Compensado naval 18mm;19.26;15.0;288.9
+93;94;Chapa OSB 12mm;35.0;7.48;261.66
+94;95;Lixa nº 60;24.0;13.21;317.09
+95;96;Lixa nº 100;36.0;6.95;250.06
+96;97;Lixa nº 220;35.0;63.26;2213.96
+97;98;Tinta acrílica 18L;30.0;28.79;863.58
+98;99;Tinta esmalte sintético 3,6L;16.9;4.36;73.68
+99;100;Tinta óleo 3,6L;24.0;12.11;290.69
+100;12;Primer selador 18L;18.0;37.77;679.84
+101;104;Verniz marítimo 3,6L;29.9;0.65;19.49
+102;107;Rolo de pintura 23cm;30.5;19.81;604.17
+103;108;"Pincel 2""";37.9;8.99;340.65
+104;109;"Pincel 3""";25.9;5.76;149.08
+105;110;Desempenadeira de aço;24.9;3.67;91.33
+106;91;Desempenadeira de PVC;24.5;5.53;135.58
+107;90;Colher de pedreiro;71.0;5.35;380.13
+108;111;Trena 5m;9.53;16.0;152.48
+109;178;Trena 10m;67.5;9.3;628.02
+110;115;Nível de bolha;39.9;18.46;736.39
+111;113;Prumo de centro;25.0;11.82;295.5
+112;117;Marreta 1kg;4.0;18.68;74.7
+113;181;Martelo unha 27mm;8.5;0.28;2.35
+114;260;Serrote;19.95;11.0;219.45
+115;266;Arco de serra;6.9;12.0;82.8
+116;268;Disco de corte 115mm;23.0;1.22;28.15
+117;267;Disco de desbaste 115mm;66.88;2.0;133.76
+118;303;Parafusadeira;18.33;2.0;36.66
+119;298;Furadeira;35.5;1.0;35.5
+120;15;Makita esmerilhadeira;20.0;73.33;1466.66
+121;16;Betoneira 400L;31.0;21.48;665.82
+122;20;Carrinho de mão;37.9;8.75;331.47
+123;21;Pá reta;52.9;1.47;77.66
+124;22;Pá de bico;71.9;3.75;269.7
+125;25;Enxada;23.0;1.15;26.5
+126;290;Colher de pedreiro;10.0;1.0;10.0
+127;225;Cabo de vassoura;45.0;7.56;340.29
+128;226;Vassoura de piaçava;47.0;9.33;438.65
+129;301;Peneira para areia;60.0;2.99;179.16
+130;62;EPI capacete;30.0;1.0;30.0
+131;63;EPI luva de raspa;28.0;8.0;224.0
+132;65;EPI bota de segurança;30.0;5.0;150.0
+133;297;Óculos de proteção;50.0;5.0;250.0
+134;300;Máscara PFF2;15.0;4.0;60.0
+135;163;Cinto de segurança;30.0;12.91;387.27
+136;164;Escada de alumínio 6 degraus;25.0;5.68;141.9
+137;83;Escora metálica 3m;41.0;21.0;861.08
+138;81;"Tubo de ferro 2""";65.9;3.19;210.35
+139;82;Telha de fibrocimento 2,44m;29.9;0.98;29.21
+140;86;Telha cerâmica;33.0;16.0;528.0
+141;88;Telha metálica galvanizada;15.0;7.0;105.0
+142;173;Cumeeira metálica;55.0;13.31;731.94
+143;165;Ripa de madeira;55.0;14.96;822.58
+144;168;Caibro de madeira;50.0;3.51;175.6
+145;171;Cimento queimado 20kg;35.0;2.01;70.42
+146;174;Argamassa colante porcelanato;110.0;2.0;220.0
+147;279;Piso cerâmico 45x45;3.95;8.0;31.6
+148;153;Revestimento 30x60;20.0;6.0;120.0
+149;154;Rodapé MDF 10cm;20.0;6.0;120.0
+150;144;Massa corrida 25kg;10.5;2.0;21.0
+151;145;Massa acrílica 25kg;10.5;3.0;31.5
+152;146;Manta asfáltica 3mm;10.5;4.0;42.0
+153;147;Impermeabilizante 18L;9.5;2.0;19.0
+154;148;Adesivo estrutural PU;10.5;3.0;31.5
+155;138;Espuma expansiva;2.99;2.0;5.98
+156;254;Cuba de apoio;50.5;1.0;50.5
+157;299;Misturador monocomando;18.75;23.0;431.25
